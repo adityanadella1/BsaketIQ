@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Order Handoff | Digital Agronomist</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "background": "#f8f9fa",
+              "error": "#ba1a1a",
+              "on-tertiary": "#ffffff",
+              "on-surface-variant": "#41493e",
+              "on-primary-container": "#86d881",
+              "on-background": "#191c1d",
+              "primary-container": "#065f18",
+              "surface-container-highest": "#e1e3e4",
+              "primary-fixed": "#a3f69c",
+              "on-secondary-container": "#003567",
+              "primary": "#00450d",
+              "secondary-container": "#54a0fe",
+              "on-secondary-fixed": "#001c3a",
+              "inverse-surface": "#2e3132",
+              "tertiary": "#293e47",
+              "secondary": "#005faf",
+              "surface-container": "#edeeef",
+              "on-surface": "#191c1d",
+              "primary-fixed-dim": "#88d982",
+              "on-error": "#ffffff",
+              "on-secondary-fixed-variant": "#004786",
+              "surface-tint": "#1b6d24",
+              "on-primary-fixed": "#002204",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed-dim": "#a5c8ff",
+              "on-tertiary-container": "#b3c9d5",
+              "secondary-fixed": "#d4e3ff",
+              "surface-container-low": "#f3f4f5",
+              "on-tertiary-fixed": "#071e27",
+              "on-error-container": "#93000a",
+              "inverse-on-surface": "#f0f1f2",
+              "on-primary": "#ffffff",
+              "tertiary-fixed": "#cfe6f2",
+              "tertiary-fixed-dim": "#b4cad6",
+              "outline-variant": "#c0c9bb",
+              "inverse-primary": "#88d982",
+              "tertiary-container": "#40555f",
+              "on-tertiary-fixed-variant": "#354a53",
+              "on-secondary": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-variant": "#e1e3e4",
+              "surface-dim": "#d9dadb",
+              "outline": "#717a6d",
+              "surface": "#f8f9fa",
+              "on-primary-fixed-variant": "#005312",
+              "surface-container-high": "#e7e8e9",
+              "surface-bright": "#f8f9fa"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-nav {
+        backdrop-filter: blur(12px);
+      }
+      .price-gradient {
+        background: linear-gradient(135deg, #00450d 0%, #065f18 100%);
+      }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-white/85 backdrop-blur-xl shadow-sm">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-green-900 font-headline">Digital Agronomist</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-headline font-semibold tracking-tight text-stone-600 hover:text-green-800 transition-colors" href="#">Home</a>
+<a class="font-headline font-semibold tracking-tight text-stone-600 hover:text-green-800 transition-colors" href="#">Compare</a>
+<a class="font-headline font-semibold tracking-tight text-green-900 border-b-2 border-green-900 pb-1" href="#">Optimizer</a>
+<a class="font-headline font-semibold tracking-tight text-stone-600 hover:text-green-800 transition-colors" href="#">Settings</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer">notifications</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer">account_circle</span>
+<button class="bg-primary text-on-primary px-5 py-2 rounded-md font-headline font-semibold text-sm hover:opacity-90 transition-all">Get Started</button>
+</div>
+</div>
+</nav>
+<main class="pt-28 pb-32 max-w-7xl mx-auto px-8">
+<!-- Hero Header -->
+<header class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<span class="text-secondary font-headline font-bold tracking-widest text-xs uppercase mb-2 block">Strategy Confirmed</span>
+<h1 class="text-5xl font-headline font-extrabold tracking-tighter text-primary leading-tight">Optimization Ready</h1>
+<p class="text-on-surface-variant mt-2 max-w-lg">We've split your basket across 3 platforms to ensure the highest quality for the lowest possible market rate.</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border-l-4 border-primary-container min-w-[300px]">
+<p class="text-xs font-headline font-semibold text-on-surface-variant tracking-wider uppercase mb-1">Total Savings Today</p>
+<div class="flex items-baseline gap-2">
+<span class="text-4xl font-headline font-extrabold text-primary">₹1,240</span>
+<span class="text-secondary font-semibold text-sm">(-22%)</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Order Handoff Bento Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Store Card: Blinkit -->
+<section class="lg:col-span-1 flex flex-col gap-6">
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary-container/5 rounded-full -mr-16 -mt-16 group-hover:scale-110 transition-transform duration-500"></div>
+<div class="flex items-center justify-between mb-8 relative">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center font-headline font-black text-on-secondary-container">B</div>
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface">Blinkit</h3>
+<p class="text-xs text-on-surface-variant">Fastest Delivery Segment</p>
+</div>
+</div>
+<button class="bg-secondary text-on-secondary px-4 py-2 rounded-md text-xs font-headline font-bold flex items-center gap-2 hover:shadow-lg transition-all">
+                            Open App <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+<div class="space-y-4 relative">
+<!-- Item Row -->
+<div class="flex items-center gap-4 p-3 bg-surface-container-low rounded-lg">
+<div class="w-16 h-16 bg-white rounded-md overflow-hidden flex-shrink-0 shadow-sm border border-outline-variant/10">
+<img class="w-full h-full object-cover" data-alt="Fresh green organic garlic bulbs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChBJJazdScnzuvo3qyM9HKI-7h4XB6in7MlXUlxsG3XX80beSyq2ys0Nm0WYK8pGWod5oKV-lkIEUedHxMFTutu3OrwcB5CZVmWwlnAbIrgDdvI_oSQK10ctOaVGNK0Rblq495A8pGtQQinc4lsbz_XARNlxDwGS1XvS3um4Va_P5lLQSqPnrg89SDIpSByFzyqEspOpfpvN1TGJuDSBP6HMx9Bm313fAXyCSNl-sStNgKzkIWefdSdWQf6X-uyXhOe2Qxu-OHYnM7"/>
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold text-on-surface">Organic Garlic</p>
+<p class="text-xs text-on-surface-variant">250g • Fresh Stock</p>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-primary">₹45</p>
+<p class="text-[10px] text-tertiary line-through">₹60</p>
+</div>
+</div>
+<!-- Item Row -->
+<div class="flex items-center gap-4 p-3 bg-surface-container-low rounded-lg">
+<div class="w-16 h-16 bg-white rounded-md overflow-hidden flex-shrink-0 shadow-sm border border-outline-variant/10">
+<img class="w-full h-full object-cover" data-alt="Large ripe organic tomatoes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxmQ6O8phq0YxenFUeuZMfrLxpBIBnKzp7gHulfH25lLAR7mVPdGp2PsAfGOIg_xyGjH1hoT3gMWxyUQ1zlHeqjOdqGOcRVQ0jNnDRj9h9adG0Dgkpx0rPAnddn8f0_ULQiVXdOZSr8X4-dL-5t4_cijro9TtlvHgxffzJkBcDRbd5Ldjiw2yIza-3lijVdwK5ctSkUaFUPRYQPUgixqqfBKh_d8ZNefJ9vr5BapeG8_f2aMvW6oJxGyM5vRCya-6WNG3NBQEIxsuI"/>
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold text-on-surface">Vine Tomatoes</p>
+<p class="text-xs text-on-surface-variant">1kg • Grade A</p>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-primary">₹120</p>
+<p class="text-[10px] text-tertiary line-through">₹145</p>
+</div>
+</div>
+</div>
+<div class="mt-8 pt-4 border-t border-surface-container flex justify-between items-center">
+<span class="text-xs font-medium text-on-surface-variant">4 Items • Approx. 12 mins</span>
+<span class="font-headline font-bold text-on-surface">Total: ₹312</span>
+</div>
+</div>
+</section>
+<!-- Store Card: Zepto -->
+<section class="lg:col-span-1 flex flex-col gap-6">
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-container/5 rounded-full -mr-16 -mt-16 group-hover:scale-110 transition-transform duration-500"></div>
+<div class="flex items-center justify-between mb-8 relative">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center font-headline font-black text-on-secondary-container">Z</div>
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface">Zepto</h3>
+<p class="text-xs text-on-surface-variant">Fresh Produce Specialist</p>
+</div>
+</div>
+<button class="bg-secondary text-on-secondary px-4 py-2 rounded-md text-xs font-headline font-bold flex items-center gap-2 hover:shadow-lg transition-all">
+                            Open App <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+<div class="space-y-4 relative">
+<!-- Item Row -->
+<div class="flex items-center gap-4 p-3 bg-surface-container-low rounded-lg">
+<div class="w-16 h-16 bg-white rounded-md overflow-hidden flex-shrink-0 shadow-sm border border-outline-variant/10">
+<img class="w-full h-full object-cover" data-alt="Fresh green head of broccoli" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWMLe-tHiqYvsHheI8Ty1XUPLG3Fy31AG4nPgYihNB2iqt7hIl0OluiKjEhnpmHqJiMdtQQWl3EpYYqkjq6ngGo8Q4Sdu7kn2fsuuDhbchJ-JR8NnC4ylPTvDUUkQP-tbhajPkzQps6ih-b0FCBO66WdmIwglQCwS0tY5ir8MGSX8EnPMtsvg-hsYgLSE0dtWV5hSvI_Z4Vfz_19RfNxFrGowZoc76CuhdkOmeEtnhxqVQuDaqAET8V121hL8AKTj-MabvIlCx-4aB"/>
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold text-on-surface">Broccoli Florets</p>
+<p class="text-xs text-on-surface-variant">500g • Hydroponic</p>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-primary">₹85</p>
+<p class="text-[10px] text-tertiary line-through">₹110</p>
+</div>
+</div>
+<!-- Item Row -->
+<div class="flex items-center gap-4 p-3 bg-surface-container-low rounded-lg">
+<div class="w-16 h-16 bg-white rounded-md overflow-hidden flex-shrink-0 shadow-sm border border-outline-variant/10">
+<img class="w-full h-full object-cover" data-alt="Fresh yellow potatoes in bulk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiBYoPQPnmqeyyldCzT3lJc6dcBLIDBygpHyqX82mvr3u2cyRDQeXUz8G16oMK8-ZmPt71eCYWZCJ8D3xoU7xT0_bhDuFbM7AOb_m3d1wjbeWYhu_LodluQEu7Q4qc6MvwZ1bmSvZ0A-ibfb61kxV5jxHkiALHupLTO_ycg9s_4ixGhMhMr2xaXOnk2jN_IPu3bFL6GBe1v8nGYizEKGnyiaa_DxXhI7r1peg1rEWXNz-J_-FzsI0WNqXd1MxicG66z8OvApCCWQxu"/>
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold text-on-surface">Golden Potatoes</p>
+<p class="text-xs text-on-surface-variant">2kg • Earthy</p>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-primary">₹72</p>
+<p class="text-[10px] text-tertiary line-through">₹95</p>
+</div>
+</div>
+</div>
+<div class="mt-8 pt-4 border-t border-surface-container flex justify-between items-center">
+<span class="text-xs font-medium text-on-surface-variant">6 Items • Approx. 15 mins</span>
+<span class="font-headline font-bold text-on-surface">Total: ₹542</span>
+</div>
+</div>
+</section>
+<!-- Store Card: Instamart -->
+<section class="lg:col-span-1 flex flex-col gap-6">
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary-container/5 rounded-full -mr-16 -mt-16 group-hover:scale-110 transition-transform duration-500"></div>
+<div class="flex items-center justify-between mb-8 relative">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center font-headline font-black text-on-secondary-container">I</div>
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface">Instamart</h3>
+<p class="text-xs text-on-surface-variant">Pantry &amp; Bulk Deals</p>
+</div>
+</div>
+<button class="bg-secondary text-on-secondary px-4 py-2 rounded-md text-xs font-headline font-bold flex items-center gap-2 hover:shadow-lg transition-all">
+                            Open App <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+<div class="space-y-4 relative">
+<!-- Item Row -->
+<div class="flex items-center gap-4 p-3 bg-surface-container-low rounded-lg">
+<div class="w-16 h-16 bg-white rounded-md overflow-hidden flex-shrink-0 shadow-sm border border-outline-variant/10">
+<img class="w-full h-full object-cover" data-alt="Carton of fresh organic milk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXVR6bARluNgJNYdh_YB4MNRjkBCPoYMM9TGXTN1VnYf7DSGSeFbCYETjzP6klSO0H1cSvHua4hAqSDgvpM58EZ7ZgZ54vYhiH4VlPS06tSv-2vee4a0_1NCP5bzz6DGsMQ7TRtZp0UGcb6N-miLRw6c4eocL_5FRYGkagKXysJLjEizIEjukdBo_Z7hgABmvGwmuURTGY0C8tMMOzYVt2anGiA3gPqmkO9t5bAeSvX51rQdggae3C_l0OQmUIOu3wfuBBMoHvawyT"/>
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold text-on-surface">Full Cream Milk</p>
+<p class="text-xs text-on-surface-variant">1L x 2 • Tetra Pack</p>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-primary">₹130</p>
+<p class="text-[10px] text-tertiary line-through">₹150</p>
+</div>
+</div>
+<!-- Item Row -->
+<div class="flex items-center gap-4 p-3 bg-surface-container-low rounded-lg">
+<div class="w-16 h-16 bg-white rounded-md overflow-hidden flex-shrink-0 shadow-sm border border-outline-variant/10">
+<img class="w-full h-full object-cover" data-alt="Brown eggs in a cardboard carton" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn9SPa3Z_6G9qzX7K7ZY6Xfz283FhbGHJ69yVftQqB2N6gYWX0DVXDCS8U0SO6KlUQvnrqA0Aazwsl99F7WoexbJmE54asQMhKkdNfb-JZ0ffSasL-jtUvbzxPZN0uxx6yrKUqr12_s3iE6FQ00Rnpo6ltSCCSNTkEuE5HANyq0_zeXmuhRVsVVHL2qHYuja1vdMZkN2S7wzfI3a1hJi3zjRY1xUwjyrTim48rkxz4-yG0V4FoBpCxtfG-CUNePZtk3Ghg738OUSHM"/>
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold text-on-surface">Free Range Eggs</p>
+<p class="text-xs text-on-surface-variant">12 Pack • Organic</p>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-primary">₹115</p>
+<p class="text-[10px] text-tertiary line-through">₹140</p>
+</div>
+</div>
+</div>
+<div class="mt-8 pt-4 border-t border-surface-container flex justify-between items-center">
+<span class="text-xs font-medium text-on-surface-variant">3 Items • Approx. 20 mins</span>
+<span class="font-headline font-bold text-on-surface">Total: ₹285</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Strategy Insights Section -->
+<section class="mt-12 bg-surface-container-high rounded-2xl p-8 flex flex-col md:flex-row gap-8 items-center border border-outline-variant/20">
+<div class="flex-1">
+<h4 class="font-headline font-bold text-2xl text-primary mb-2">Why this works</h4>
+<p class="text-on-surface-variant leading-relaxed">By splitting your order, we bypassed high demand pricing for tomatoes on Blinkit while securing Instamart's loyalty discount on dairy. Your digital agronomist has analyzed over 4,000 real-time data points to finalize this handoff.</p>
+</div>
+<div class="grid grid-cols-2 gap-4 w-full md:w-auto">
+<div class="bg-surface-container-lowest p-4 rounded-xl flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">eco</span>
+<div>
+<p class="text-[10px] uppercase tracking-tighter font-bold text-on-surface-variant">Quality Score</p>
+<p class="text-lg font-headline font-extrabold text-primary">9.8/10</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">timer</span>
+<div>
+<p class="text-[10px] uppercase tracking-tighter font-bold text-on-surface-variant">Avg. Arrival</p>
+<p class="text-lg font-headline font-extrabold text-primary">16m</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Handoff Footer -->
+<footer class="fixed bottom-0 w-full z-40 bg-surface-container-lowest shadow-[0_-8px_30px_rgb(0,0,0,0.06)] py-6 border-t border-surface-container">
+<div class="max-w-7xl mx-auto px-12 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-8">
+<div>
+<p class="text-xs font-headline font-semibold text-on-surface-variant tracking-wider uppercase">Total Expenditure</p>
+<p class="text-2xl font-headline font-extrabold text-on-surface">₹1,139.00</p>
+</div>
+<div class="h-10 w-px bg-surface-container-highest"></div>
+<div class="hidden sm:block">
+<p class="text-xs font-headline font-semibold text-on-surface-variant tracking-wider uppercase">Efficiency Rank</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+<span class="text-sm font-bold text-primary">Top 1% of users</span>
+</div>
+</div>
+</div>
+<div class="flex gap-4 w-full md:w-auto">
+<button class="flex-1 md:flex-none border border-outline-variant text-on-surface-variant px-6 py-3 rounded-md font-headline font-bold text-sm flex items-center justify-center gap-2 hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-base">share</span> Share Strategy
+                </button>
+<button class="flex-1 md:flex-none price-gradient text-on-primary px-10 py-3 rounded-md font-headline font-extrabold text-sm shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all">
+                    Finalize Handoff
+                </button>
+</div>
+</div>
+</footer>
+<!-- Site Information Footer -->
+<div class="bg-stone-100 dark:bg-stone-950 w-full border-t border-stone-200 dark:border-stone-800 mb-24">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full px-12 py-16 max-w-7xl mx-auto">
+<div>
+<div class="text-lg font-bold text-green-900 dark:text-green-100 mb-4 font-headline">Digital Agronomist</div>
+<p class="font-body text-sm text-stone-500 dark:text-stone-400 max-w-sm">© 2024 Digital Agronomist. Precision Pricing for the Modern Kitchen.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<a class="font-body text-sm text-stone-500 dark:text-stone-400 hover:text-green-900 dark:hover:text-green-100 underline decoration-2 underline-offset-4 transition-all duration-200 ease-in-out" href="#">Privacy Policy</a>
+<a class="font-body text-sm text-stone-500 dark:text-stone-400 hover:text-green-900 dark:hover:text-green-100 underline decoration-2 underline-offset-4 transition-all duration-200 ease-in-out" href="#">Terms of Service</a>
+<a class="font-body text-sm text-stone-500 dark:text-stone-400 hover:text-green-900 dark:hover:text-green-100 underline decoration-2 underline-offset-4 transition-all duration-200 ease-in-out" href="#">Support</a>
+</div>
+</div>
+</div>
+</body></html>

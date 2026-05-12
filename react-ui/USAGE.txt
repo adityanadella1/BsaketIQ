@@ -1,0 +1,6 @@
+﻿// Usage example (React):
+// import BasketIQMainPage from "./react-ui/BasketIQMainPage";
+//
+// export default function App() {
+//   return <BasketIQMainPage />;
+// }

@@ -1,0 +1,195 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BasketIQ | Premium Grocery Savings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Yellowtail&family=Playfair+Display:wght@500;600;700;800&family=Lato:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link rel="preload" as="image" href="./assets/images/login-hero-desktop.webp" imagesrcset="./assets/images/login-hero-mobile.webp 768w, ./assets/images/login-hero-tablet.webp 1280w, ./assets/images/login-hero-desktop.webp 1920w" imagesizes="100vw" fetchpriority="high" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <section id="onboardingScreen" class="onboarding-screen fade-in">
+      <picture class="login-hero-media parallax-layer" data-parallax="10">
+        <source media="(max-width: 768px)" srcset="./assets/images/login-hero-mobile.webp" type="image/webp" />
+        <source media="(max-width: 1280px)" srcset="./assets/images/login-hero-tablet.webp" type="image/webp" />
+        <img src="./assets/images/login-hero-desktop.webp" alt="Fresh grocery typography background" />
+      </picture>
+
+      <div class="login-overlay"></div>
+      <div class="login-text-gradient"></div>
+      <div class="particle-field" aria-hidden="true"></div>
+
+      <div class="onboard-layout">
+        <div class="onboard-left reveal" data-stagger="0">
+          <p class="eyebrow">BasketIQ Premium</p>
+          <h1 id="heroHeading">Save money on groceries automatically</h1>
+          <p>From list to checkout in minutes. We compare carts across top platforms and uncover the best way to buy.</p>
+        </div>
+
+        <div class="onboard-right reveal" data-stagger="1">
+          <article class="glass-card auth-card" id="loginCard">
+            <h2>Welcome to BasketIQ</h2>
+            <p class="muted">Login and start saving on every grocery run.</p>
+
+            <button id="googleLoginBtn" class="btn btn-light full" type="button">Continue with Google</button>
+
+            <div class="divider"><span>OR</span></div>
+
+            <label class="field-label" for="phoneInput">Phone number login (OTP)</label>
+            <div class="phone-row">
+              <input id="phoneInput" type="tel" placeholder="+91 98765 43210" />
+              <button id="sendOtpBtn" class="btn btn-soft" type="button">Send OTP</button>
+            </div>
+
+            <div id="otpWrap" class="otp-wrap hidden">
+              <input id="otpInput" type="text" placeholder="Enter OTP" maxlength="6" />
+              <button id="verifyOtpBtn" class="btn btn-primary" type="button">Verify</button>
+            </div>
+
+            <div id="addressStep" class="address-step hidden">
+              <h3>Where should we deliver?</h3>
+              <div class="address-actions">
+                <button id="autoDetectBtn" class="btn btn-light" type="button">Auto-detect location</button>
+              </div>
+              <input id="addressInput" type="text" placeholder="Enter address manually" />
+              <button id="continueToAppBtn" class="btn btn-primary full" type="button">Continue</button>
+              <p id="addressStatus" class="muted">Address helps estimate platform availability and ETA.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <main id="appShell" class="app-shell hidden">
+      <picture class="main-bg-media parallax-layer" data-parallax="16">
+        <source media="(max-width: 768px)" srcset="./assets/images/main-bg-mobile.webp" type="image/webp" />
+        <source media="(max-width: 1280px)" srcset="./assets/images/main-bg-tablet.webp" type="image/webp" />
+        <img src="./assets/images/main-bg-desktop.webp" alt="Soft grocery flat lay background" />
+      </picture>
+      <div class="main-bg-overlay"></div>
+      <div class="blob blob-green"></div>
+      <div class="blob blob-yellow"></div>
+
+      <header class="topbar reveal" data-stagger="0">
+        <div class="brand-wrap">
+          <span class="brand-dot">BIQ</span>
+          <div>
+            <p class="eyebrow">Smart Grocery Engine</p>
+            <h2>BasketIQ</h2>
+          </div>
+        </div>
+        <p id="userAddressText" class="muted"></p>
+      </header>
+
+      <section class="section-80 input-section section-alt reveal" data-stagger="0">
+        <div class="section-head">
+          <h3>Build your grocery list</h3>
+          <p>We found a better deal for you starts here.</p>
+        </div>
+
+        <div class="workspace-grid">
+          <aside class="glass-card left-panel interactive-card reveal" data-stagger="1">
+            <label class="field-label" for="itemInput">Enter items (e.g., milk 2L, rice 5kg)</label>
+            <div class="input-row">
+              <input id="itemInput" type="text" autocomplete="off" placeholder="Type item name" />
+              <input id="qtyInput" type="number" min="1" value="1" />
+              <button id="addItemBtn" class="btn btn-primary" type="button">Add</button>
+            </div>
+            <div id="suggestionBox" class="suggestion-box"></div>
+
+            <div class="list-head">
+              <h4>Your list</h4>
+              <span id="listCount" class="muted">0 items</span>
+            </div>
+            <div id="editableList" class="editable-list"></div>
+          </aside>
+
+          <aside class="glass-card right-panel interactive-card reveal" data-stagger="2">
+            <div class="list-head">
+              <h4>Live cart preview</h4>
+              <span id="estimatedTotal" class="total-chip">₹0</span>
+            </div>
+            <div id="cartPreview" class="cart-preview"></div>
+
+            <div class="action-row">
+              <button id="compareBtn" class="btn btn-light" type="button">Compare Prices</button>
+              <button id="findBestBtn" class="btn btn-primary" type="button">Find Best Price</button>
+            </div>
+
+            <p class="muted">Here’s the cheapest way to buy your groceries appears after comparison.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="resultsScreen" class="section-80 results-screen hidden reveal" data-stagger="0">
+        <div class="savings-hero interactive-card reveal" data-stagger="1">
+          <p class="eyebrow">Smart shopping unlocked</p>
+          <h3>You saved <span id="savedAmount">₹0</span></h3>
+          <p id="savingsSubtext">Compared across 4 platforms</p>
+        </div>
+
+        <div class="tabs-row reveal" data-stagger="2">
+          <button id="tabCheapest" class="tab-btn active" type="button">Cheapest Platform</button>
+          <button id="tabSplit" class="tab-btn" type="button">Save More with Smart Split <span class="badge">Best Savings</span></button>
+        </div>
+
+        <div id="cheapestView" class="tab-view">
+          <div id="platformCards" class="platform-cards"></div>
+        </div>
+
+        <div id="splitView" class="tab-view hidden">
+          <div id="splitAssignments" class="split-assignments"></div>
+        </div>
+
+        <div class="cta-row reveal" data-stagger="3">
+          <button id="proceedCheckoutBtn" class="btn btn-primary" type="button">Proceed to Checkout</button>
+        </div>
+      </section>
+
+      <section id="checkoutScreen" class="section-80 checkout-screen hidden section-alt reveal" data-stagger="0">
+        <div class="section-head">
+          <h3>Checkout confirmation</h3>
+          <p>We prepared the fastest and cheapest purchase path for you.</p>
+        </div>
+
+        <div id="checkoutGroups" class="checkout-groups"></div>
+
+        <article class="summary-card interactive-card">
+          <h4>Total cost summary</h4>
+          <p id="checkoutTotal" class="summary-total">₹0</p>
+          <p id="etaRange" class="muted">Estimated Delivery Time: 18–25 mins</p>
+          <div id="openPlatformBtns" class="platform-open-row"></div>
+        </article>
+      </section>
+    </main>
+
+    <div id="loadingOverlay" class="loading-overlay hidden">
+      <article class="loading-card glass-card">
+        <h3>Comparing Prices...</h3>
+        <div class="steps-list">
+          <p id="step1" class="active">1. Fetching prices...</p>
+          <p id="step2">2. Comparing platforms...</p>
+          <p id="step3">3. Optimizing cart...</p>
+        </div>
+
+        <div class="progress-track">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+
+        <div class="floating-logos">
+          <span>Blinkit</span>
+          <span>Zepto</span>
+          <span>Instamart</span>
+          <span>BigBasket</span>
+        </div>
+      </article>
+    </div>
+
+    <div id="confettiLayer" class="confetti-layer"></div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#86d881",
+              "secondary-container": "#54a0fe",
+              "surface-variant": "#e1e3e4",
+              "surface-tint": "#1b6d24",
+              "on-primary-fixed": "#002204",
+              "inverse-surface": "#2e3132",
+              "surface-container-low": "#f3f4f5",
+              "on-tertiary-container": "#b3c9d5",
+              "primary-fixed-dim": "#88d982",
+              "on-tertiary-fixed": "#071e27",
+              "surface-container-lowest": "#ffffff",
+              "background": "#f8f9fa",
+              "on-primary": "#ffffff",
+              "on-secondary-container": "#003567",
+              "inverse-primary": "#88d982",
+              "error-container": "#ffdad6",
+              "tertiary-fixed": "#cfe6f2",
+              "on-secondary": "#ffffff",
+              "inverse-on-surface": "#f0f1f2",
+              "surface-dim": "#d9dadb",
+              "surface-container-high": "#e7e8e9",
+              "surface-bright": "#f8f9fa",
+              "outline": "#717a6d",
+              "on-background": "#191c1d",
+              "surface-container": "#edeeef",
+              "tertiary": "#293e47",
+              "on-tertiary": "#ffffff",
+              "on-surface": "#191c1d",
+              "tertiary-container": "#40555f",
+              "tertiary-fixed-dim": "#b4cad6",
+              "on-primary-fixed-variant": "#005312",
+              "primary": "#00450d",
+              "on-tertiary-fixed-variant": "#354a53",
+              "outline-variant": "#c0c9bb",
+              "secondary": "#005faf",
+              "primary-container": "#065f18",
+              "surface-container-highest": "#e1e3e4",
+              "on-error-container": "#93000a",
+              "on-secondary-fixed-variant": "#004786",
+              "primary-fixed": "#a3f69c",
+              "on-secondary-fixed": "#001c3a",
+              "error": "#ba1a1a",
+              "on-error": "#ffffff",
+              "secondary-fixed": "#d4e3ff",
+              "secondary-fixed-dim": "#a5c8ff",
+              "surface": "#f8f9fa",
+              "on-surface": "#191c1d",
+              "on-surface-variant": "#41493e"
+            },
+            fontFamily: {
+              "headline": ["Playfair Display", "serif"],
+              "body": ["Plus Jakarta Sans", "sans-serif"],
+              "label": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+            letter-spacing: -0.01em;
+        }
+        .editorial-spacing {
+            letter-spacing: 0.05em;
+        }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface antialiased">
+<!-- TopAppBar -->
+<header class="bg-white/80 backdrop-blur-xl text-green-900 fixed top-0 w-full z-50 border-b border-stone-100">
+<div class="flex items-center justify-between px-6 py-5 w-full max-w-none">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-primary scale-90" data-icon="eco">eco</span>
+<h1 class="text-lg font-bold tracking-tight text-primary font-body">Digital Agronomist</h1>
+</div>
+<div class="w-9 h-9 rounded-full bg-surface-container overflow-hidden active:scale-95 transition-transform duration-200 cursor-pointer border border-stone-200/50">
+<img class="w-full h-full object-cover" data-alt="User profile avatar close up" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARdEa9KjBmNjDSsH6RGgdv6zQ6Fko4zv5VMsV42fOEpZwZx7x9m8WB0IhF55VrrVcyOTftHiWjaI7CrO2C6jkQp3DoznMAZRH6kIoJxOMs_3YnZ_9LD167j1YvFR97dfjx849F3STFKJutPeOI_01dLy1QAEmBPIJQAsglotuVpTXZ4Ha4F4i6a1TkzkPXg5GGVonJsDOHMMefBQZwgw3bJVDcr3O04X3r9gcD2f8yZFf3gdneoCgPIooGuY9sVcP6ASNztntS1N8-"/>
+</div>
+</div>
+</header>
+<main class="pt-28 pb-32 px-6 max-w-2xl mx-auto">
+<!-- Hero Section -->
+<section class="mb-10">
+<h2 class="font-headline text-4xl font-bold tracking-tight text-primary mb-3">Smart Shopping List</h2>
+<p class="text-on-surface-variant font-light leading-relaxed text-lg">Optimize your basket with real-time price intelligence.</p>
+</section>
+<!-- Search & Add Section -->
+<div class="mb-12 relative">
+<div class="flex items-center gap-3 bg-white p-2.5 rounded-2xl shadow-sm border border-stone-100">
+<div class="pl-3 text-outline/60">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</div>
+<input class="w-full bg-transparent border-none focus:ring-0 text-base py-3 placeholder:text-outline/40 font-medium" placeholder="Add 'Amul Milk' or 'Sugar 1kg'..." type="text"/>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-xl font-bold text-sm tracking-wide hover:bg-primary-container transition-all active:scale-95">
+                Add
+            </button>
+</div>
+<!-- Suggestion Chip Group -->
+<div class="flex flex-wrap gap-2.5 mt-5">
+<span class="px-2 py-1 text-on-surface-variant/70 text-[10px] uppercase font-bold tracking-widest editorial-spacing">Quick Add:</span>
+<button class="px-4 py-1.5 bg-white border border-stone-100 text-secondary text-xs font-semibold rounded-full hover:bg-secondary/5 transition-colors">Organic Eggs</button>
+<button class="px-4 py-1.5 bg-white border border-stone-100 text-secondary text-xs font-semibold rounded-full hover:bg-secondary/5 transition-colors">Whole Wheat Bread</button>
+<button class="px-4 py-1.5 bg-white border border-stone-100 text-secondary text-xs font-semibold rounded-full hover:bg-secondary/5 transition-colors">Avocados</button>
+</div>
+</div>
+<!-- Basket Grid -->
+<div class="space-y-5">
+<div class="flex items-end justify-between mb-4 px-1">
+<h3 class="font-headline font-bold text-2xl text-primary">Your Basket</h3>
+<span class="text-[10px] font-bold uppercase tracking-[0.2em] text-outline/60 editorial-spacing">4 Items Added</span>
+</div>
+<!-- Item Card 1: Amul Milk -->
+<div class="bg-white rounded-2xl p-4 flex items-center gap-5 border border-stone-50 shadow-[0_2px_8px_-2px_rgba(0,0,0,0.04)] group transition-all duration-300">
+<div class="relative w-20 h-20 bg-stone-50 rounded-xl overflow-hidden shrink-0 border border-stone-100/50">
+<img class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all duration-500" data-alt="Bottle of fresh dairy milk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEhz27cdjCSZvPcgJb0BTEij_K4hR6TqYgfgyL-8pVZw1kcjFx2UpnMdaUGibnJgVVzA0WirVl5DWpA8bKBTHm5XpzNT1_3s490n2UH6Sw7j1udiCrZvCqIljJiOcERI4kyUpe3sHs7K88NfEwxM3cklp0FpPdlipuaVsNwmjXVcjGTQimtQcWOYX4n15tC1-dAe2P9q5tjIj9fqfqxmG_tRhK7l7Qxk17Jy6Siuo_XparNM2OsvmX3FsLF8ae8M9Fh0JX1ZKlSEqs"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-lg text-on-surface tracking-tight">Amul Milk</h4>
+<span class="text-xs text-on-surface-variant/80 font-medium tracking-wide uppercase text-[10px]">Full Cream • 1L</span>
+</div>
+<div class="flex items-center bg-stone-50 rounded-xl p-1.5 border border-stone-100">
+<button class="w-8 h-8 flex items-center justify-center text-outline hover:text-primary transition-colors active:scale-90">
+<span class="material-symbols-outlined text-lg" data-icon="remove">remove</span>
+</button>
+<span class="w-8 text-center font-bold text-sm font-body">2</span>
+<button class="w-8 h-8 flex items-center justify-center text-outline hover:text-primary transition-colors active:scale-90">
+<span class="material-symbols-outlined text-lg" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- Item Card 2: Sugar -->
+<div class="bg-white rounded-2xl p-4 flex items-center gap-5 border border-stone-50 shadow-[0_2px_8px_-2px_rgba(0,0,0,0.04)] group">
+<div class="relative w-20 h-20 bg-stone-50 rounded-xl overflow-hidden shrink-0 border border-stone-100/50">
+<img class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all duration-500" data-alt="Bag of organic white sugar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHMM9PsuWTWrC_M3zn-AzGG6fxBF-S98PxpQsU1paBBPlrF_7ljMAh-MV7534ISShd0KT-fYTjSU5rLn0pxay-ceXLPI3uG1ly_DslZj7YEmBUblZWZxXTJDeZH88qa3BNrVgZVxn7mgL2ar2GTlKhiDJlYcEh6Q27QZUL7n5894ZZAdidzH7lO6JCOgqm_SL9XwahgYZ_dX2phBRQxG5HiEI0HgAxnhWiRqnz1KgMkEjR55SWAy4ztAuLU7d4DbY-laau2Ihf6TUp"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-lg text-on-surface tracking-tight">White Sugar</h4>
+<span class="text-xs text-on-surface-variant/80 font-medium tracking-wide uppercase text-[10px]">Fine Granulated • 1kg</span>
+</div>
+<div class="flex items-center bg-stone-50 rounded-xl p-1.5 border border-stone-100">
+<button class="w-8 h-8 flex items-center justify-center text-outline hover:text-primary transition-colors active:scale-90">
+<span class="material-symbols-outlined text-lg" data-icon="remove">remove</span>
+</button>
+<span class="w-8 text-center font-bold text-sm">1</span>
+<button class="w-8 h-8 flex items-center justify-center text-outline hover:text-primary transition-colors active:scale-90">
+<span class="material-symbols-outlined text-lg" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- Item Card 3: Gala Apples -->
+<div class="bg-white rounded-2xl p-4 flex items-center gap-5 border border-stone-50 shadow-[0_2px_8px_-2px_rgba(0,0,0,0.04)] group">
+<div class="relative w-20 h-20 bg-stone-50 rounded-xl overflow-hidden shrink-0 border border-stone-100/50">
+<img class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all duration-500" data-alt="Red gala apples fresh" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyquYll5orJHO61QgVJ-YsCFsqKf3VVbiA_uZDYYjUHC5kbHBd4JdbcDXz5qbJoA41s4YqT1Thv-DKf5mdoHJ5IEAMHCYKvBfQqm-xd9E-xtlmkyj76OJNo0sd-ty5D7bgwUINXKb026DmmRMyfqV5oq90kaENSSrCaYHJ3ZLfRU6PMl11SOoXZoPn0usLNSts_5LxuhTeI2k3la7keBi-2j8PZD3AkjAZV28rPBMRmGVrnGxZ7vJ_wGxwdqHlGB3w-hXTUw4-gFmN"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-lg text-on-surface tracking-tight">Gala Apples</h4>
+<span class="text-xs text-on-surface-variant/80 font-medium tracking-wide uppercase text-[10px]">Organic • 6 Pack</span>
+</div>
+<div class="flex items-center bg-stone-50 rounded-xl p-1.5 border border-stone-100">
+<button class="w-8 h-8 flex items-center justify-center text-outline hover:text-primary transition-colors active:scale-90">
+<span class="material-symbols-outlined text-lg" data-icon="remove">remove</span>
+</button>
+<span class="w-8 text-center font-bold text-sm">1</span>
+<button class="w-8 h-8 flex items-center justify-center text-outline hover:text-primary transition-colors active:scale-90">
+<span class="material-symbols-outlined text-lg" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- Item Card 4: Olive Oil -->
+<div class="bg-white rounded-2xl p-4 flex items-center gap-5 border border-stone-50 shadow-[0_2px_8px_-2px_rgba(0,0,0,0.04)] group">
+<div class="relative w-20 h-20 bg-stone-50 rounded-xl overflow-hidden shrink-0 border border-stone-100/50">
+<img class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all duration-500" data-alt="Bottle of extra virgin olive oil" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY_KcS_B3KzGl1mPq1_zAWCmeZFV2SgQWaB1woaJf5y7JwWuNhSuemfupRQioPTSoz3YnH3Q5ymvolWwVy5kaanDUqLIXIEJqrDQSbT_lA0C7c_1juaIW0nslsbTpSqKVm3JcphiY7fjWl01NoCWctLSccxUW4lxTJuXK1DRT0j3W4_3U_7FTCj7gf1a9fZtWGx3ZWe04kNJgEEN6Tl_6DX1f_L-yRZRrMOcvMsFB4uPsJY3M8KBNl-Jzwcml37VDE51Q9-Vuk_hHr"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-lg text-on-surface tracking-tight">Olive Oil</h4>
+<span class="text-xs text-on-surface-variant/80 font-medium tracking-wide uppercase text-[10px]">Extra Virgin • 500ml</span>
+</div>
+<div class="flex items-center bg-stone-50 rounded-xl p-1.5 border border-stone-100">
+<button class="w-8 h-8 flex items-center justify-center text-outline hover:text-primary transition-colors active:scale-90">
+<span class="material-symbols-outlined text-lg" data-icon="remove">remove</span>
+</button>
+<span class="w-8 text-center font-bold text-sm">1</span>
+<button class="w-8 h-8 flex items-center justify-center text-outline hover:text-primary transition-colors active:scale-90">
+<span class="material-symbols-outlined text-lg" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Price Intelligence Micro-Insight -->
+<div class="mt-12 p-6 bg-secondary/5 rounded-2xl border border-secondary/10 flex items-start gap-5">
+<span class="material-symbols-outlined text-secondary pt-0.5" data-icon="lightbulb">lightbulb</span>
+<div>
+<p class="text-[11px] font-bold uppercase tracking-widest text-secondary mb-1.5 editorial-spacing">Optimization Insight</p>
+<p class="text-sm text-on-surface-variant font-medium leading-relaxed">Comparing these 4 items across 8 local stores could save you up to <span class="text-primary font-bold">₹142</span> today.</p>
+</div>
+</div>
+</main>
+<!-- Fixed Action Bar (Floating above BottomNav) -->
+<div class="fixed bottom-28 left-1/2 -translate-x-1/2 w-[calc(100%-3rem)] max-w-2xl px-4 z-40">
+<button class="w-full bg-primary text-on-primary py-5 rounded-2xl font-body font-bold text-base shadow-2xl shadow-primary/30 flex items-center justify-center gap-3 active:scale-95 transition-all">
+<span class="material-symbols-outlined scale-90" data-icon="compare_arrows">compare_arrows</span>
+        Compare Prices
+    </button>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-8 pt-3 bg-white/90 backdrop-blur-2xl z-50 border-t border-stone-100 shadow-[0_-8px_32px_rgba(0,0,0,0.03)]">
+<div class="flex flex-col items-center justify-center text-stone-400 px-5 py-2 hover:text-primary transition-all duration-300 active:scale-90 group">
+<span class="material-symbols-outlined text-2xl" data-icon="home">home</span>
+<span class="text-[10px] font-bold uppercase tracking-widest mt-1.5 editorial-spacing">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-400 px-5 py-2 hover:text-primary transition-all duration-300 active:scale-90 group">
+<span class="material-symbols-outlined text-2xl" data-icon="compare_arrows">compare_arrows</span>
+<span class="text-[10px] font-bold uppercase tracking-widest mt-1.5 editorial-spacing">Compare</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-primary/5 text-primary rounded-2xl px-6 py-2 active:scale-90 transition-all duration-300 border border-primary/10">
+<span class="material-symbols-outlined text-2xl" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-[10px] font-bold uppercase tracking-widest mt-1.5 editorial-spacing">Optimize</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-400 px-5 py-2 hover:text-primary transition-all duration-300 active:scale-90 group">
+<span class="material-symbols-outlined text-2xl" data-icon="settings">settings</span>
+<span class="text-[10px] font-bold uppercase tracking-widest mt-1.5 editorial-spacing">Settings</span>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,21 @@
+{
+  "name": "basketiq-monorepo",
+  "private": true,
+  "version": "2.0.0",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"cmd /c set PORT=4100&& npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "dev:backend": "cmd /c set PORT=4100&& npm run dev -w backend",
+    "dev:frontend": "npm run dev -w frontend",
+    "build": "npm run build -w backend && npm run build -w frontend",
+    "start": "npm run start -w backend",
+    "optimize:images": "node scripts/optimize-images.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "sharp": "^0.34.5"
+  }
+}

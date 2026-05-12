@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "background": "#f8f9fa",
+              "error": "#ba1a1a",
+              "on-tertiary": "#ffffff",
+              "on-surface-variant": "#41493e",
+              "on-primary-container": "#86d881",
+              "on-background": "#191c1d",
+              "primary-container": "#065f18",
+              "surface-container-highest": "#e1e3e4",
+              "primary-fixed": "#a3f69c",
+              "on-secondary-container": "#003567",
+              "primary": "#00450d",
+              "secondary-container": "#54a0fe",
+              "on-secondary-fixed": "#001c3a",
+              "inverse-surface": "#2e3132",
+              "tertiary": "#293e47",
+              "secondary": "#005faf",
+              "surface-container": "#edeeef",
+              "on-surface": "#191c1d",
+              "primary-fixed-dim": "#88d982",
+              "on-error": "#ffffff",
+              "on-secondary-fixed-variant": "#004786",
+              "surface-tint": "#1b6d24",
+              "on-primary-fixed": "#002204",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed-dim": "#a5c8ff",
+              "on-tertiary-container": "#b3c9d5",
+              "secondary-fixed": "#d4e3ff",
+              "surface-container-low": "#f3f4f5",
+              "on-tertiary-fixed": "#071e27",
+              "on-error-container": "#93000a",
+              "inverse-on-surface": "#f0f1f2",
+              "on-primary": "#ffffff",
+              "tertiary-fixed": "#cfe6f2",
+              "tertiary-fixed-dim": "#b4cad6",
+              "outline-variant": "#c0c9bb",
+              "inverse-primary": "#88d982",
+              "tertiary-container": "#40555f",
+              "on-tertiary-fixed-variant": "#354a53",
+              "on-secondary": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-variant": "#e1e3e4",
+              "surface-dim": "#d9dadb",
+              "outline": "#717a6d",
+              "surface": "#f8f9fa",
+              "on-primary-fixed-variant": "#005312",
+              "surface-container-high": "#e7e8e9",
+              "surface-bright": "#f8f9fa"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pricing-signature {
+            font-feature-settings: "tnum";
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 18px;
+            height: 18px;
+            background: #00450d;
+            cursor: pointer;
+            border-radius: 50%;
+        }
+        .zebra-row:nth-child(even) {
+            background-color: #e7e8e9;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/85 dark:bg-stone-900/85 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto font-['Manrope'] font-semibold tracking-tight">
+<div class="text-2xl font-bold tracking-tighter text-green-900 dark:text-green-50">Digital Agronomist</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-stone-600 dark:text-stone-400 hover:text-green-800 dark:hover:text-green-200 transition-colors" href="#">Home</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-green-800 dark:hover:text-green-200 transition-colors" href="#">Compare</a>
+<a class="text-green-900 dark:text-green-400 border-b-2 border-green-900 dark:border-green-400 pb-1" href="#">Optimizer</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-green-800 dark:hover:text-green-200 transition-colors" href="#">Settings</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-stone-600 cursor-pointer" data-icon="notifications">notifications</span>
+<span class="material-symbols-outlined text-stone-600 cursor-pointer" data-icon="account_circle">account_circle</span>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2 rounded-md font-semibold hover:opacity-90 transition-all">Get Started</button>
+</div>
+</div>
+</nav>
+<main class="pt-24 pb-16 px-6 max-w-7xl mx-auto space-y-12">
+<!-- Editorial Header -->
+<header class="relative overflow-hidden py-12">
+<div class="relative z-10 max-w-2xl">
+<span class="text-secondary font-bold tracking-widest text-xs uppercase mb-4 block">Intelligence Suite</span>
+<h1 class="font-headline text-5xl md:text-6xl font-extrabold text-primary tracking-tight leading-[1.1]">
+                    Optimize your harvest, <br/>minimize the cost.
+                </h1>
+<p class="mt-6 text-on-surface-variant text-lg leading-relaxed max-w-xl font-medium">
+                    Our proprietary algorithms analyze 4,000+ data points daily to identify the most efficient procurement route for your kitchen.
+                </p>
+</div>
+<div class="absolute -right-20 -top-10 w-96 h-96 bg-primary-fixed/30 rounded-full blur-[100px]"></div>
+</header>
+<!-- Configuration Panel (Controls) -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm space-y-8 col-span-1">
+<div>
+<h3 class="font-headline text-lg font-bold mb-4">Precision Engine</h3>
+<div class="space-y-6">
+<div class="space-y-3">
+<div class="flex justify-between text-sm font-medium">
+<span>Optimization Depth</span>
+<span class="text-secondary">Ultra High</span>
+</div>
+<input class="w-full h-1 bg-surface-container rounded-lg appearance-none cursor-pointer accent-primary" max="100" min="0" type="range" value="85"/>
+<p class="text-[10px] text-stone-400 leading-tight">Deeper optimization requires more delivery windows but maximizes savings.</p>
+</div>
+</div>
+</div>
+<div class="pt-6 border-t border-outline-variant/15">
+<h3 class="font-headline text-lg font-bold mb-4">Platform Inclusion</h3>
+<div class="space-y-4">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm font-medium group-hover:text-primary transition-colors">FreshDirect Premium</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm font-medium group-hover:text-primary transition-colors">Organic Heritage Market</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm font-medium group-hover:text-primary transition-colors">Urban Farmer Direct</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm font-medium group-hover:text-primary transition-colors">Wholesale Club Plus</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Recommended Strategy Highlight -->
+<div class="md:col-span-2 bg-gradient-to-br from-primary to-primary-container rounded-xl p-10 text-on-primary relative overflow-hidden flex flex-col justify-between group">
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined" data-icon="stars" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="text-sm font-bold tracking-widest uppercase opacity-80">Recommended Strategy</span>
+</div>
+<h2 class="font-headline text-4xl font-extrabold mb-2">Split Cart Efficiency</h2>
+<p class="text-primary-fixed/80 max-w-md font-medium">By distributing your list across two specialized vendors, you achieve maximum procurement efficiency.</p>
+</div>
+<div class="relative z-10 mt-12 flex items-baseline gap-4">
+<span class="text-xs font-bold uppercase tracking-widest opacity-60">Estimated Savings</span>
+<span class="font-headline text-7xl font-extrabold tracking-tighter pricing-signature">₹1,840</span>
+<span class="text-2xl font-bold text-primary-fixed">/ week</span>
+</div>
+<div class="absolute right-[-5%] top-[-10%] opacity-10 pointer-events-none transition-transform group-hover:scale-110 duration-700">
+<span class="material-symbols-outlined text-[300px]" data-icon="query_stats">query_stats</span>
+</div>
+</div>
+</section>
+<!-- Detailed Comparison Section -->
+<section class="space-y-8">
+<div class="flex items-end justify-between">
+<h2 class="font-headline text-3xl font-bold tracking-tight">Strategy Breakdown</h2>
+<button class="text-secondary font-bold text-sm hover:underline underline-offset-4 flex items-center gap-1">
+                    Export Analysis <span class="material-symbols-outlined text-sm" data-icon="download">download</span>
+</button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+<!-- Single Store Card -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm flex flex-col">
+<div class="p-8 pb-4">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-headline text-xl font-bold text-on-surface">Single Store Route</h3>
+<p class="text-sm text-on-surface-variant">Urban Farmer Direct</p>
+</div>
+<div class="bg-surface-container-highest px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">Low Effort</div>
+</div>
+<div class="pricing-signature text-3xl font-extrabold text-on-surface mb-8">₹5,420 <span class="text-sm font-normal text-on-surface-variant tracking-normal">total spend</span></div>
+</div>
+<div class="flex-grow space-y-1">
+<div class="zebra-row px-8 py-3 flex justify-between items-center">
+<span class="text-sm font-medium">Heirloom Tomatoes (2kg)</span>
+<span class="text-sm font-semibold">₹440</span>
+</div>
+<div class="zebra-row px-8 py-3 flex justify-between items-center">
+<span class="text-sm font-medium">Organic Avocado (1pk)</span>
+<span class="text-sm font-semibold">₹680</span>
+</div>
+<div class="zebra-row px-8 py-3 flex justify-between items-center">
+<span class="text-sm font-medium">Artisan Sourdough</span>
+<span class="text-sm font-semibold">₹280</span>
+</div>
+<div class="zebra-row px-8 py-3 flex justify-between items-center">
+<span class="text-sm font-medium">Almond Milk (3L)</span>
+<span class="text-sm font-semibold">₹510</span>
+</div>
+<div class="px-8 py-4 text-center">
+<span class="text-xs font-bold text-stone-400 italic">+ 12 more items</span>
+</div>
+</div>
+<div class="p-6 bg-surface-container-high/50 border-t border-outline-variant/10">
+<button class="w-full py-3 bg-white border border-outline-variant/30 text-on-surface font-bold rounded-lg hover:bg-stone-50 transition-colors">Select This Route</button>
+</div>
+</div>
+<!-- Split Cart Card (High Savings) -->
+<div class="bg-surface-container-lowest ring-1 ring-primary/10 rounded-xl overflow-hidden shadow-lg flex flex-col relative transform lg:-translate-y-4">
+<div class="absolute top-0 right-0 bg-secondary text-on-secondary text-[10px] font-bold px-4 py-1.5 rounded-bl-xl uppercase tracking-widest">Maximum Yield</div>
+<div class="p-8 pb-4">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-headline text-xl font-bold text-primary">Split Cart Precision</h3>
+<p class="text-sm text-secondary">Heritage Market + FreshDirect</p>
+</div>
+</div>
+<div class="flex items-baseline gap-3 mb-8">
+<div class="pricing-signature text-3xl font-extrabold text-primary">₹3,580</div>
+<div class="text-secondary font-bold text-sm bg-secondary-fixed px-2 py-0.5 rounded leading-none">SAVE ₹1,840</div>
+</div>
+</div>
+<div class="flex-grow">
+<!-- Group A -->
+<div class="px-8 py-2 bg-primary/5 border-l-4 border-primary">
+<span class="text-[10px] font-bold uppercase text-primary tracking-tighter">Vendor A: Heritage Market</span>
+</div>
+<div class="zebra-row px-8 py-3 flex justify-between items-center">
+<span class="text-sm font-medium">Heirloom Tomatoes (2kg)</span>
+<span class="text-sm font-semibold text-primary">₹310</span>
+</div>
+<div class="zebra-row px-8 py-3 flex justify-between items-center">
+<span class="text-sm font-medium">Organic Avocado (1pk)</span>
+<span class="text-sm font-semibold text-primary">₹420</span>
+</div>
+<!-- Group B -->
+<div class="px-8 py-2 bg-secondary/5 border-l-4 border-secondary mt-2">
+<span class="text-[10px] font-bold uppercase text-secondary tracking-tighter">Vendor B: FreshDirect</span>
+</div>
+<div class="zebra-row px-8 py-3 flex justify-between items-center">
+<span class="text-sm font-medium">Artisan Sourdough</span>
+<span class="text-sm font-semibold text-secondary">₹210</span>
+</div>
+<div class="zebra-row px-8 py-3 flex justify-between items-center">
+<span class="text-sm font-medium">Almond Milk (3L)</span>
+<span class="text-sm font-semibold text-secondary">₹380</span>
+</div>
+<div class="px-8 py-4 text-center">
+<span class="text-xs font-bold text-stone-400 italic">+ 11 more optimized allocations</span>
+</div>
+</div>
+<div class="p-6 bg-primary text-on-primary">
+<button class="w-full py-3 bg-gradient-to-br from-primary to-primary-container text-white font-bold rounded-lg shadow-xl shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all">Execute Optimized Split</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Asymmetric Info Card -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center py-12">
+<div class="relative">
+<div class="aspect-video bg-surface-container rounded-3xl overflow-hidden shadow-2xl relative">
+<img alt="Fresh vegetable market display" class="w-full h-full object-cover grayscale-25 opacity-90" data-alt="High resolution shot of organic vegetables in a wooden crate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAbEqJf7_ahjoc6juL5RT1Xn6AzKIGsCGKD3tPPQToBL8pLdzbNJgfmaevsj8-jI9AA7wenF5pOOhRnuOZJ1e9CRMUBGqn93fu9ce57azBC6gN1wotTXYWmI2Rb9VbWA9Q4mhB9N3-tHz9gNydYT7BRLS0TuSDVxLPkR-TvLbaZJ7qs4eTqT3AlhIqP-h-T7nHvS-ezkYL8KhtOYnsEMNjN8U_EWPOWAdAwWDCLhlO0IjeYqjEqBgeWITOR91lYUVUjLvQ3fMKrZ2i"/>
+<div class="absolute inset-0 bg-primary/20 mix-blend-multiply"></div>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-2xl shadow-xl max-w-xs border border-outline-variant/10">
+<div class="flex items-center gap-2 mb-2 text-primary">
+<span class="material-symbols-outlined" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-bold text-sm tracking-tight">Verified Pricing</span>
+</div>
+<p class="text-xs text-on-surface-variant font-medium leading-relaxed">Our data is updated every 15 minutes via direct API connection with local vendors.</p>
+</div>
+</div>
+<div class="space-y-6">
+<h3 class="font-headline text-4xl font-extrabold text-on-surface tracking-tight">How we find your yield.</h3>
+<p class="text-on-surface-variant leading-relaxed">Traditional shoppers prioritize convenience, losing up to 30% of their purchasing power to store-specific markups. Digital Agronomist treats your grocery list as a logistics challenge, optimizing for the best unit price across your local ecosystem.</p>
+<ul class="space-y-4">
+<li class="flex items-start gap-4">
+<div class="mt-1 w-6 h-6 bg-primary-fixed rounded-full flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-xs" data-icon="check">check</span>
+</div>
+<div>
+<span class="font-bold block">Dynamic Benchmarking</span>
+<span class="text-sm text-on-surface-variant">Real-time comparison against regional average prices.</span>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<div class="mt-1 w-6 h-6 bg-primary-fixed rounded-full flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-xs" data-icon="check">check</span>
+</div>
+<div>
+<span class="font-bold block">Delivery Consolidation</span>
+<span class="text-sm text-on-surface-variant">Intelligent routing to minimize delivery fees across splits.</span>
+</div>
+</li>
+</ul>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-stone-200 dark:border-stone-800 bg-stone-100 dark:bg-stone-950">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full px-12 py-16 max-w-7xl mx-auto font-['Inter'] text-sm text-stone-500 dark:text-stone-400">
+<div class="space-y-4">
+<div class="text-lg font-bold text-green-900 dark:text-green-100">Digital Agronomist</div>
+<p class="max-w-xs">© 2024 Digital Agronomist. Precision Pricing for the Modern Kitchen.</p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-6">
+<div class="flex flex-col gap-3">
+<a class="text-stone-500 dark:text-stone-400 hover:text-green-900 dark:hover:text-green-100 underline decoration-2 underline-offset-4 transition-all" href="#">Privacy Policy</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-green-900 dark:hover:text-green-100 underline decoration-2 underline-offset-4 transition-all" href="#">Terms of Service</a>
+</div>
+<div class="flex flex-col gap-3">
+<a class="text-stone-500 dark:text-stone-400 hover:text-green-900 dark:hover:text-green-100 underline decoration-2 underline-offset-4 transition-all" href="#">Data Sources</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-green-900 dark:hover:text-green-100 underline decoration-2 underline-offset-4 transition-all" href="#">Support</a>
+</div>
+<div class="flex flex-col gap-3">
+<a class="text-stone-500 dark:text-stone-400 hover:text-green-900 dark:hover:text-green-100 underline decoration-2 underline-offset-4 transition-all" href="#">Contact</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

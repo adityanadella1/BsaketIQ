@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "background": "#f8f9fa",
+              "error": "#ba1a1a",
+              "on-tertiary": "#ffffff",
+              "on-surface-variant": "#41493e",
+              "on-primary-container": "#86d881",
+              "on-background": "#191c1d",
+              "primary-container": "#065f18",
+              "surface-container-highest": "#e1e3e4",
+              "primary-fixed": "#a3f69c",
+              "on-secondary-container": "#003567",
+              "primary": "#00450d",
+              "secondary-container": "#54a0fe",
+              "on-secondary-fixed": "#001c3a",
+              "inverse-surface": "#2e3132",
+              "tertiary": "#293e47",
+              "secondary": "#005faf",
+              "surface-container": "#edeeef",
+              "on-surface": "#191c1d",
+              "primary-fixed-dim": "#88d982",
+              "on-error": "#ffffff",
+              "on-secondary-fixed-variant": "#004786",
+              "surface-tint": "#1b6d24",
+              "on-primary-fixed": "#002204",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed-dim": "#a5c8ff",
+              "on-tertiary-container": "#b3c9d5",
+              "secondary-fixed": "#d4e3ff",
+              "surface-container-low": "#f3f4f5",
+              "on-tertiary-fixed": "#071e27",
+              "on-error-container": "#93000a",
+              "inverse-on-surface": "#f0f1f2",
+              "on-primary": "#ffffff",
+              "tertiary-fixed": "#cfe6f2",
+              "tertiary-fixed-dim": "#b4cad6",
+              "outline-variant": "#c0c9bb",
+              "inverse-primary": "#88d982",
+              "tertiary-container": "#40555f",
+              "on-tertiary-fixed-variant": "#354a53",
+              "on-secondary": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-variant": "#e1e3e4",
+              "surface-dim": "#d9dadb",
+              "outline": "#717a6d",
+              "surface": "#f8f9fa",
+              "on-primary-fixed-variant": "#005312",
+              "surface-container-high": "#e7e8e9",
+              "surface-bright": "#f8f9fa"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #f8f9fa;
+        color: #191c1d;
+      }
+      .font-headline { font-family: 'Manrope', sans-serif; }
+      .glass-nav {
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(12px);
+      }
+      .price-gradient {
+        background: linear-gradient(135deg, #00450d 0%, #065f18 100%);
+      }
+      .asymmetric-bleed {
+        transform: translate(-10%, -10%);
+      }
+    </style>
+</head>
+<body class="bg-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav shadow-sm">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-green-900 font-headline">Digital Agronomist</div>
+<div class="hidden md:flex items-center gap-8 font-headline font-semibold tracking-tight">
+<a class="text-stone-600 hover:text-green-800 transition-colors" href="#">Home</a>
+<a class="text-stone-600 hover:text-green-800 transition-colors" href="#">Compare</a>
+<a class="text-green-900 border-b-2 border-green-900 pb-1" href="#">Optimizer</a>
+<a class="text-stone-600 hover:text-green-800 transition-colors" href="#">Settings</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-stone-50 rounded-full transition-all">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 hover:bg-stone-50 rounded-full transition-all">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+<button class="ml-2 px-6 py-2 price-gradient text-on-primary font-headline font-semibold rounded-xl text-sm transition-transform active:scale-95">
+                    Get Started
+                </button>
+</div>
+</div>
+</nav>
+<main class="pt-28 pb-20 px-8 max-w-7xl mx-auto">
+<!-- Hero Search Section -->
+<div class="flex flex-col items-center mb-16">
+<h1 class="font-headline text-4xl font-extrabold text-on-surface mb-8 tracking-tight">Smart Shopping List</h1>
+<div class="w-full max-w-2xl relative">
+<div class="flex items-center px-6 py-4 bg-surface-container-lowest rounded-full shadow-sm">
+<span class="material-symbols-outlined text-stone-400 mr-3" data-icon="search">search</span>
+<input class="w-full bg-transparent border-none focus:ring-0 text-lg font-body outline-none" placeholder="Add organic kale, pasture-raised eggs..." type="text"/>
+<span class="material-symbols-outlined text-primary ml-2 cursor-pointer" data-icon="add_circle" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+</div>
+<div class="flex flex-wrap justify-center gap-2 mt-6">
+<button class="px-4 py-1.5 bg-surface-container text-on-surface-variant text-sm font-medium rounded-full hover:bg-surface-container-high transition-colors">
+                        + Avocado
+                    </button>
+<button class="px-4 py-1.5 bg-surface-container text-on-surface-variant text-sm font-medium rounded-full hover:bg-surface-container-high transition-colors">
+                        + Sourdough
+                    </button>
+<button class="px-4 py-1.5 bg-surface-container text-on-surface-variant text-sm font-medium rounded-full hover:bg-surface-container-high transition-colors">
+                        + Oat Milk
+                    </button>
+<button class="px-4 py-1.5 bg-surface-container text-on-surface-variant text-sm font-medium rounded-full hover:bg-surface-container-high transition-colors">
+                        + Honey
+                    </button>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-12 gap-12">
+<!-- Main Content: Your Basket -->
+<div class="col-span-12 lg:col-span-8">
+<div class="flex justify-between items-end mb-8">
+<h2 class="font-headline text-2xl font-bold">Your Basket <span class="text-stone-400 font-normal ml-2">4 items</span></h2>
+<button class="text-secondary text-sm font-semibold hover:underline decoration-2 underline-offset-4">Clear All</button>
+</div>
+<!-- Shopping List Table -->
+<div class="space-y-4">
+<!-- Item 1 -->
+<div class="group flex items-center bg-surface-container-lowest p-6 rounded-xl hover:shadow-md transition-shadow">
+<div class="relative w-24 h-24 mr-8">
+<img alt="" class="w-full h-full object-cover rounded-xl asymmetric-bleed absolute" data-alt="Fresh bundle of organic kale leaves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxg6sjRbEjNRNPMxm1yeYJk-FmlA_CyYOYl_59pOtydOPDy0lPoqn8N0j3RTc81mlbiq0XEtDyZ5kIv6DdkASpf7PnlubhASu5tat3NyCzTFJmNsjRHC0LzAJ7RTMyBVnb_cu17CIpRXXWG41zZMH-8TCfODUef98b5pKAVQP6SDgS9HWzApKcvCkyJ8UWe9z3vwGwpKJhigJGQ1IWmJWTNh5-MfhHCYpo4ojNyVBdFAWCLXWgcUGjTzev2ZWK-X7Wr7gml0MKew3g"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-headline font-bold text-lg text-on-surface">Organic Dino Kale</h3>
+<p class="text-stone-500 text-sm font-body">Locally Sourced • 1 Bunch</p>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center bg-surface-container rounded-full px-3 py-1">
+<button class="p-1 hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm" data-icon="remove">remove</span></button>
+<span class="px-4 font-headline font-bold">2</span>
+<button class="p-1 hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm" data-icon="add">add</span></button>
+</div>
+<div class="text-right min-w-[80px]">
+<span class="block font-headline font-semibold text-primary text-lg">$6.98</span>
+<span class="text-stone-400 text-xs">$3.49 / unit</span>
+</div>
+<button class="text-stone-300 hover:text-error transition-colors p-2">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group flex items-center bg-surface-container-lowest p-6 rounded-xl hover:shadow-md transition-shadow">
+<div class="relative w-24 h-24 mr-8">
+<img alt="" class="w-full h-full object-cover rounded-xl asymmetric-bleed absolute" data-alt="Carton of fresh pasture raised eggs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5AvCTY46ryGRKSI0cSS2KbyuNbgBg-uwdu7IrpJZqoQeqeoysjN7jtd9bzO19NCiqtAKzBwJtK0MAsOZwxrTHmUr4S5CCDrJy8ZnPDtIIT7XnivesuWNybRals0fBCS6we-t0ozY2fD2V54vBBTnFc3LZ9W8ONqJwWY_BrGQFYnrhAlxE6FsdcT6r9hPHjZvJm17OBaMCVi4E8xvwVJ8xiCX6GNrUNxgDJVpyaMmdJlvnup6K8Dy1MonyUAUQ_EHMm_4FDNMa4bwB"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-headline font-bold text-lg text-on-surface">Pasture-Raised Eggs</h3>
+<p class="text-stone-500 text-sm font-body">Grade A • 12 Count</p>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center bg-surface-container rounded-full px-3 py-1">
+<button class="p-1 hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm" data-icon="remove">remove</span></button>
+<span class="px-4 font-headline font-bold">1</span>
+<button class="p-1 hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm" data-icon="add">add</span></button>
+</div>
+<div class="text-right min-w-[80px]">
+<span class="block font-headline font-semibold text-primary text-lg">$8.50</span>
+<span class="text-stone-400 text-xs">$0.71 / egg</span>
+</div>
+<button class="text-stone-300 hover:text-error transition-colors p-2">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="group flex items-center bg-surface-container-lowest p-6 rounded-xl hover:shadow-md transition-shadow">
+<div class="relative w-24 h-24 mr-8">
+<img alt="" class="w-full h-full object-cover rounded-xl asymmetric-bleed absolute" data-alt="A glass bottle of fresh organic milk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD46k7zR02b1X_01F2e-udG2fye5ougHC3AVHiPxtcMYSo-QynWFXT4gV9fxVf2x9OgliwpDc8y1nIMzDPpn8UhmJLQjmCwtFtt7PsHB2ncpuY4_n7kSi8ln76r8i_8XhC-6gqClDLY7gsgy68KyyBeHcEx1N8o7gbT0rjL78M2PC64qGLPzlP1FpKrECAtIYKyRTxhO9TmBezBY9-Hw75AUH306QSdyCEArdWhytSqughJ_j0C717H8WnyHDdovSAv0tnpixliTc5W"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-headline font-bold text-lg text-on-surface">Organic Whole Milk</h3>
+<p class="text-stone-500 text-sm font-body">Glass Bottle • 64 fl oz</p>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center bg-surface-container rounded-full px-3 py-1">
+<button class="p-1 hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm" data-icon="remove">remove</span></button>
+<span class="px-4 font-headline font-bold">1</span>
+<button class="p-1 hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm" data-icon="add">add</span></button>
+</div>
+<div class="text-right min-w-[80px]">
+<span class="block font-headline font-semibold text-primary text-lg">$5.25</span>
+<span class="text-stone-400 text-xs">$0.08 / oz</span>
+</div>
+<button class="text-stone-300 hover:text-error transition-colors p-2">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="group flex items-center bg-surface-container-lowest p-6 rounded-xl hover:shadow-md transition-shadow">
+<div class="relative w-24 h-24 mr-8">
+<img alt="" class="w-full h-full object-cover rounded-xl asymmetric-bleed absolute" data-alt="Whole avocados in a rustic bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQgUt0KoQP9ako3LoAeSu2XEIH4JK5sXRzhpX6NtIjx9201Ykfo7MzFZIfzNeJftoDda0jRnY6cLAS3D7z3MhCc9jLr8uxsFgROE7W5oJb0jvqbkV2FJuzbXG2aphKv12O-DqSzASxWUZAOBsjqNe4cNgk3hv-v-cA-WSabitsQUFnhWc3LBtKlY2rN4v4G_AF3iFZ3dZUrVXQkGeooRAMjoTb_7fRCN_IlYSfeU6VaEFjscIzklEpSKzYGn139iwIpMDVwmmeJ8ft"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-headline font-bold text-lg text-on-surface">Hass Avocado</h3>
+<p class="text-stone-500 text-sm font-body">Extra Large • Organic</p>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center bg-surface-container rounded-full px-3 py-1">
+<button class="p-1 hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm" data-icon="remove">remove</span></button>
+<span class="px-4 font-headline font-bold">3</span>
+<button class="p-1 hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm" data-icon="add">add</span></button>
+</div>
+<div class="text-right min-w-[80px]">
+<span class="block font-headline font-semibold text-primary text-lg">$5.97</span>
+<span class="text-stone-400 text-xs">$1.99 / unit</span>
+</div>
+<button class="text-stone-300 hover:text-error transition-colors p-2">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Side Panel: Optimization Insight -->
+<div class="col-span-12 lg:col-span-4 space-y-8">
+<div class="bg-primary-container text-on-primary-container p-8 rounded-xl relative overflow-hidden">
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined" data-icon="trending_down">trending_down</span>
+<span class="font-headline font-bold text-sm uppercase tracking-wider">Optimization Insight</span>
+</div>
+<h4 class="font-headline text-3xl font-extrabold text-white mb-2">$26.70</h4>
+<p class="text-primary-fixed-dim text-sm font-body leading-relaxed mb-6">Current basket total. We've found potential savings of <span class="text-white font-bold">$4.12</span> across 3 retailers nearby.</p>
+<div class="space-y-4">
+<div class="flex justify-between items-center py-3 border-t border-white/10">
+<span class="text-sm font-medium">Retailer Average</span>
+<span class="text-sm font-bold">$30.82</span>
+</div>
+<div class="flex justify-between items-center py-3 border-t border-white/10">
+<span class="text-sm font-medium">Best Price (Whole Foods)</span>
+<span class="text-sm font-bold text-primary-fixed">$22.58</span>
+</div>
+</div>
+<button class="w-full mt-8 py-4 bg-white text-primary font-headline font-bold rounded-xl shadow-lg transition-transform active:scale-95 hover:bg-stone-50">
+                            Compare Prices
+                        </button>
+</div>
+<!-- Abstract Decorative Element -->
+<div class="absolute -right-12 -bottom-12 w-48 h-48 bg-white/5 rounded-full blur-3xl"></div>
+</div>
+<!-- Secondary Insight Card -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/10">
+<h5 class="font-headline font-bold text-lg mb-4">Nutrition Profile</h5>
+<div class="space-y-4">
+<div class="flex justify-between text-sm">
+<span class="text-stone-500">Fresh Produce</span>
+<span class="font-bold">62%</span>
+</div>
+<div class="w-full bg-stone-200 h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full" style="width: 62%"></div>
+</div>
+<div class="flex justify-between text-sm pt-2">
+<span class="text-stone-500">Organic Content</span>
+<span class="font-bold">85%</span>
+</div>
+<div class="w-full bg-stone-200 h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full" style="width: 85%"></div>
+</div>
+</div>
+<p class="mt-6 text-xs text-stone-400 font-body italic">"Your list is currently exceeding the average nutrition density for this week's plan."</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-stone-200 dark:border-stone-800 bg-stone-100">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full px-12 py-16 max-w-7xl mx-auto">
+<div>
+<div class="text-lg font-bold text-green-900 font-headline mb-4">Digital Agronomist</div>
+<p class="font-['Inter'] text-sm text-stone-500 max-w-xs leading-relaxed">
+                    © 2024 Digital Agronomist. Precision Pricing for the Modern Kitchen. Empowering conscious consumers with data-driven grocery insights.
+                </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+<div class="flex flex-col gap-3">
+<span class="text-green-700 font-medium text-sm font-headline">Platform</span>
+<a class="text-stone-500 hover:text-green-900 underline decoration-2 underline-offset-4 text-sm transition-all" href="#">Data Sources</a>
+<a class="text-stone-500 hover:text-green-900 underline decoration-2 underline-offset-4 text-sm transition-all" href="#">Support</a>
+</div>
+<div class="flex flex-col gap-3">
+<span class="text-green-700 font-medium text-sm font-headline">Legal</span>
+<a class="text-stone-500 hover:text-green-900 underline decoration-2 underline-offset-4 text-sm transition-all" href="#">Privacy Policy</a>
+<a class="text-stone-500 hover:text-green-900 underline decoration-2 underline-offset-4 text-sm transition-all" href="#">Terms of Service</a>
+</div>
+<div class="flex flex-col gap-3">
+<span class="text-green-700 font-medium text-sm font-headline">Contact</span>
+<a class="text-stone-500 hover:text-green-900 underline decoration-2 underline-offset-4 text-sm transition-all" href="#">Contact Us</a>
+<div class="flex gap-4 mt-2">
+<span class="material-symbols-outlined text-stone-400 cursor-pointer hover:text-primary transition-colors" data-icon="public">public</span>
+<span class="material-symbols-outlined text-stone-400 cursor-pointer hover:text-primary transition-colors" data-icon="mail">mail</span>
+</div>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

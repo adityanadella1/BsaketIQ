@@ -1,0 +1,558 @@
+{
+  "users": [
+    {
+      "id": "c27bef68-59af-46a5-a525-0092dcc4bef5",
+      "name": "Demo User",
+      "email": "demo729464906@basketiq.app",
+      "passwordHash": "$2a$10$bHyX03NSe/dpuo0IZcsm1uMU10hpAtqSym1RxIhkzaXaXKGTew7i6",
+      "createdAt": "2026-03-21T15:27:12.273Z"
+    },
+    {
+      "id": "0c1b7502-a094-41e5-a538-d94a37995997",
+      "name": "Demo User",
+      "email": "demo1130325218@basketiq.app",
+      "passwordHash": "$2a$10$NfY.88FVNHTBwr9.ginMAOkMIxr6uJBkixDA3qUhFbZGne2EDE.Rm",
+      "createdAt": "2026-03-21T15:55:49.361Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "194bc784-acbd-46d7-81e8-8dd32618ed98",
+      "userId": "c27bef68-59af-46a5-a525-0092dcc4bef5",
+      "tokenHash": "873d73393a212e9ea7f60cc862585c5101a4b819bc5200251d5435ce6a009d54",
+      "expiresAt": "2026-04-20T15:27:12.000Z",
+      "createdAt": "2026-03-21T15:27:12.374Z"
+    },
+    {
+      "id": "270e3774-639f-40f7-a5db-6b7dca314dd6",
+      "userId": "0c1b7502-a094-41e5-a538-d94a37995997",
+      "tokenHash": "065bd4b78c3ecd4de609ad47088be6cb77b96bc187e990e4d2f42dcac6cba751",
+      "expiresAt": "2026-04-20T15:55:49.000Z",
+      "createdAt": "2026-03-21T15:55:49.437Z"
+    }
+  ],
+  "carts": [
+    {
+      "id": "2b33927a-13e9-4788-a084-0a0d150d1e19",
+      "userId": "c27bef68-59af-46a5-a525-0092dcc4bef5",
+      "name": "Weekly Essentials",
+      "itemsText": "milk x2\nbread x1",
+      "splitEnabled": true,
+      "comparisonSnapshot": {
+        "items": [
+          {
+            "raw": "milk x2",
+            "name": "milk",
+            "quantity": 2,
+            "prices": {
+              "blinkit": {
+                "available": true,
+                "unitPrice": 63.86,
+                "lineTotal": 127.72,
+                "source": "fallback"
+              },
+              "zepto": {
+                "available": true,
+                "unitPrice": 60.74,
+                "lineTotal": 121.48,
+                "source": "fallback"
+              },
+              "instamart": {
+                "available": true,
+                "unitPrice": 58.11,
+                "lineTotal": 116.22,
+                "source": "fallback"
+              },
+              "bigbasket": {
+                "available": true,
+                "unitPrice": 63.22,
+                "lineTotal": 126.44,
+                "source": "fallback"
+              }
+            }
+          },
+          {
+            "raw": "bread x1",
+            "name": "bread",
+            "quantity": 1,
+            "prices": {
+              "blinkit": {
+                "available": true,
+                "unitPrice": 46.8,
+                "lineTotal": 46.8,
+                "source": "fallback"
+              },
+              "zepto": {
+                "available": true,
+                "unitPrice": 45.4,
+                "lineTotal": 45.4,
+                "source": "fallback"
+              },
+              "instamart": {
+                "available": true,
+                "unitPrice": 46.81,
+                "lineTotal": 46.81,
+                "source": "fallback"
+              },
+              "bigbasket": {
+                "available": true,
+                "unitPrice": 41.88,
+                "lineTotal": 41.88,
+                "source": "fallback"
+              }
+            }
+          }
+        ],
+        "platformTotals": [
+          {
+            "platform": {
+              "id": "blinkit",
+              "name": "Blinkit",
+              "multiplier": 1,
+              "varianceSeed": 7,
+              "freeDeliveryAbove": 899,
+              "deliveryFee": 38,
+              "serviceFee": 7,
+              "discountThreshold": 1500,
+              "discountRate": 0.04,
+              "eta": "10-18 min"
+            },
+            "subtotal": 174.52,
+            "missingItems": 0,
+            "delivery": 38,
+            "service": 7,
+            "discount": 0,
+            "total": 219.52,
+            "valid": true,
+            "eta": "10-18 min",
+            "dataSource": "fallback",
+            "connectorStatus": "missing_connector_url"
+          },
+          {
+            "platform": {
+              "id": "zepto",
+              "name": "Zepto",
+              "multiplier": 0.97,
+              "varianceSeed": 13,
+              "freeDeliveryAbove": 799,
+              "deliveryFee": 35,
+              "serviceFee": 6,
+              "discountThreshold": 1400,
+              "discountRate": 0.05,
+              "eta": "8-15 min"
+            },
+            "subtotal": 166.88,
+            "missingItems": 0,
+            "delivery": 35,
+            "service": 6,
+            "discount": 0,
+            "total": 207.88,
+            "valid": true,
+            "eta": "8-15 min",
+            "dataSource": "fallback",
+            "connectorStatus": "missing_connector_url"
+          },
+          {
+            "platform": {
+              "id": "instamart",
+              "name": "Instamart",
+              "multiplier": 1.03,
+              "varianceSeed": 19,
+              "freeDeliveryAbove": 999,
+              "deliveryFee": 42,
+              "serviceFee": 9,
+              "discountThreshold": 1600,
+              "discountRate": 0.035,
+              "eta": "12-20 min"
+            },
+            "subtotal": 163.03,
+            "missingItems": 0,
+            "delivery": 42,
+            "service": 9,
+            "discount": 0,
+            "total": 214.03,
+            "valid": true,
+            "eta": "12-20 min",
+            "dataSource": "fallback",
+            "connectorStatus": "missing_connector_url"
+          },
+          {
+            "platform": {
+              "id": "bigbasket",
+              "name": "BigBasket",
+              "multiplier": 0.99,
+              "varianceSeed": 23,
+              "freeDeliveryAbove": 1200,
+              "deliveryFee": 28,
+              "serviceFee": 5,
+              "discountThreshold": 1800,
+              "discountRate": 0.06,
+              "eta": "25-45 min"
+            },
+            "subtotal": 168.32,
+            "missingItems": 0,
+            "delivery": 28,
+            "service": 5,
+            "discount": 0,
+            "total": 201.32,
+            "valid": true,
+            "eta": "25-45 min",
+            "dataSource": "fallback",
+            "connectorStatus": "missing_connector_url"
+          }
+        ],
+        "bestSingle": {
+          "platform": {
+            "id": "bigbasket",
+            "name": "BigBasket",
+            "multiplier": 0.99,
+            "varianceSeed": 23,
+            "freeDeliveryAbove": 1200,
+            "deliveryFee": 28,
+            "serviceFee": 5,
+            "discountThreshold": 1800,
+            "discountRate": 0.06,
+            "eta": "25-45 min"
+          },
+          "subtotal": 168.32,
+          "missingItems": 0,
+          "delivery": 28,
+          "service": 5,
+          "discount": 0,
+          "total": 201.32,
+          "valid": true,
+          "eta": "25-45 min",
+          "dataSource": "fallback",
+          "connectorStatus": "missing_connector_url"
+        },
+        "splitPlan": {
+          "total": 201.32,
+          "usedPlatforms": [
+            {
+              "platform": {
+                "id": "bigbasket",
+                "name": "BigBasket",
+                "multiplier": 0.99,
+                "varianceSeed": 23,
+                "freeDeliveryAbove": 1200,
+                "deliveryFee": 28,
+                "serviceFee": 5,
+                "discountThreshold": 1800,
+                "discountRate": 0.06,
+                "eta": "25-45 min"
+              },
+              "subtotal": 168.32,
+              "charges": {
+                "delivery": 28,
+                "service": 5,
+                "discount": 0,
+                "total": 201.32
+              }
+            }
+          ],
+          "assignment": [
+            {
+              "itemName": "milk",
+              "quantity": 2,
+              "platformId": "bigbasket",
+              "platformName": "BigBasket",
+              "lineTotal": 126.44
+            },
+            {
+              "itemName": "bread",
+              "quantity": 1,
+              "platformId": "bigbasket",
+              "platformName": "BigBasket",
+              "lineTotal": 41.88
+            }
+          ]
+        },
+        "connectors": [
+          {
+            "platform": "blinkit",
+            "source": "fallback",
+            "status": "missing_connector_url"
+          },
+          {
+            "platform": "zepto",
+            "source": "fallback",
+            "status": "missing_connector_url"
+          },
+          {
+            "platform": "instamart",
+            "source": "fallback",
+            "status": "missing_connector_url"
+          },
+          {
+            "platform": "bigbasket",
+            "source": "fallback",
+            "status": "missing_connector_url"
+          }
+        ]
+      },
+      "createdAt": "2026-03-21T15:27:12.531Z",
+      "updatedAt": "2026-03-21T15:27:12.531Z"
+    },
+    {
+      "id": "6849d1e6-da69-45b3-ad13-a8a0a1dcd61d",
+      "userId": "0c1b7502-a094-41e5-a538-d94a37995997",
+      "name": "Weekly Essentials",
+      "itemsText": "milk x2\nbread x1",
+      "splitEnabled": true,
+      "comparisonSnapshot": {
+        "items": [
+          {
+            "raw": "milk x2",
+            "name": "milk",
+            "quantity": 2,
+            "prices": {
+              "blinkit": {
+                "available": true,
+                "unitPrice": 63.86,
+                "lineTotal": 127.72,
+                "source": "fallback"
+              },
+              "zepto": {
+                "available": true,
+                "unitPrice": 60.74,
+                "lineTotal": 121.48,
+                "source": "fallback"
+              },
+              "instamart": {
+                "available": true,
+                "unitPrice": 58.11,
+                "lineTotal": 116.22,
+                "source": "fallback"
+              },
+              "bigbasket": {
+                "available": true,
+                "unitPrice": 63.22,
+                "lineTotal": 126.44,
+                "source": "fallback"
+              }
+            }
+          },
+          {
+            "raw": "bread x1",
+            "name": "bread",
+            "quantity": 1,
+            "prices": {
+              "blinkit": {
+                "available": true,
+                "unitPrice": 46.8,
+                "lineTotal": 46.8,
+                "source": "fallback"
+              },
+              "zepto": {
+                "available": true,
+                "unitPrice": 45.4,
+                "lineTotal": 45.4,
+                "source": "fallback"
+              },
+              "instamart": {
+                "available": true,
+                "unitPrice": 46.81,
+                "lineTotal": 46.81,
+                "source": "fallback"
+              },
+              "bigbasket": {
+                "available": true,
+                "unitPrice": 41.88,
+                "lineTotal": 41.88,
+                "source": "fallback"
+              }
+            }
+          }
+        ],
+        "platformTotals": [
+          {
+            "platform": {
+              "id": "blinkit",
+              "name": "Blinkit",
+              "multiplier": 1,
+              "varianceSeed": 7,
+              "freeDeliveryAbove": 899,
+              "deliveryFee": 38,
+              "serviceFee": 7,
+              "discountThreshold": 1500,
+              "discountRate": 0.04,
+              "eta": "10-18 min"
+            },
+            "subtotal": 174.52,
+            "missingItems": 0,
+            "delivery": 38,
+            "service": 7,
+            "discount": 0,
+            "total": 219.52,
+            "valid": true,
+            "eta": "10-18 min",
+            "dataSource": "fallback",
+            "connectorStatus": "missing_connector_url"
+          },
+          {
+            "platform": {
+              "id": "zepto",
+              "name": "Zepto",
+              "multiplier": 0.97,
+              "varianceSeed": 13,
+              "freeDeliveryAbove": 799,
+              "deliveryFee": 35,
+              "serviceFee": 6,
+              "discountThreshold": 1400,
+              "discountRate": 0.05,
+              "eta": "8-15 min"
+            },
+            "subtotal": 166.88,
+            "missingItems": 0,
+            "delivery": 35,
+            "service": 6,
+            "discount": 0,
+            "total": 207.88,
+            "valid": true,
+            "eta": "8-15 min",
+            "dataSource": "fallback",
+            "connectorStatus": "missing_connector_url"
+          },
+          {
+            "platform": {
+              "id": "instamart",
+              "name": "Instamart",
+              "multiplier": 1.03,
+              "varianceSeed": 19,
+              "freeDeliveryAbove": 999,
+              "deliveryFee": 42,
+              "serviceFee": 9,
+              "discountThreshold": 1600,
+              "discountRate": 0.035,
+              "eta": "12-20 min"
+            },
+            "subtotal": 163.03,
+            "missingItems": 0,
+            "delivery": 42,
+            "service": 9,
+            "discount": 0,
+            "total": 214.03,
+            "valid": true,
+            "eta": "12-20 min",
+            "dataSource": "fallback",
+            "connectorStatus": "missing_connector_url"
+          },
+          {
+            "platform": {
+              "id": "bigbasket",
+              "name": "BigBasket",
+              "multiplier": 0.99,
+              "varianceSeed": 23,
+              "freeDeliveryAbove": 1200,
+              "deliveryFee": 28,
+              "serviceFee": 5,
+              "discountThreshold": 1800,
+              "discountRate": 0.06,
+              "eta": "25-45 min"
+            },
+            "subtotal": 168.32,
+            "missingItems": 0,
+            "delivery": 28,
+            "service": 5,
+            "discount": 0,
+            "total": 201.32,
+            "valid": true,
+            "eta": "25-45 min",
+            "dataSource": "fallback",
+            "connectorStatus": "missing_connector_url"
+          }
+        ],
+        "bestSingle": {
+          "platform": {
+            "id": "bigbasket",
+            "name": "BigBasket",
+            "multiplier": 0.99,
+            "varianceSeed": 23,
+            "freeDeliveryAbove": 1200,
+            "deliveryFee": 28,
+            "serviceFee": 5,
+            "discountThreshold": 1800,
+            "discountRate": 0.06,
+            "eta": "25-45 min"
+          },
+          "subtotal": 168.32,
+          "missingItems": 0,
+          "delivery": 28,
+          "service": 5,
+          "discount": 0,
+          "total": 201.32,
+          "valid": true,
+          "eta": "25-45 min",
+          "dataSource": "fallback",
+          "connectorStatus": "missing_connector_url"
+        },
+        "splitPlan": {
+          "total": 201.32,
+          "usedPlatforms": [
+            {
+              "platform": {
+                "id": "bigbasket",
+                "name": "BigBasket",
+                "multiplier": 0.99,
+                "varianceSeed": 23,
+                "freeDeliveryAbove": 1200,
+                "deliveryFee": 28,
+                "serviceFee": 5,
+                "discountThreshold": 1800,
+                "discountRate": 0.06,
+                "eta": "25-45 min"
+              },
+              "subtotal": 168.32,
+              "charges": {
+                "delivery": 28,
+                "service": 5,
+                "discount": 0,
+                "total": 201.32
+              }
+            }
+          ],
+          "assignment": [
+            {
+              "itemName": "milk",
+              "quantity": 2,
+              "platformId": "bigbasket",
+              "platformName": "BigBasket",
+              "lineTotal": 126.44
+            },
+            {
+              "itemName": "bread",
+              "quantity": 1,
+              "platformId": "bigbasket",
+              "platformName": "BigBasket",
+              "lineTotal": 41.88
+            }
+          ]
+        },
+        "connectors": [
+          {
+            "platform": "blinkit",
+            "source": "fallback",
+            "status": "missing_connector_url"
+          },
+          {
+            "platform": "zepto",
+            "source": "fallback",
+            "status": "missing_connector_url"
+          },
+          {
+            "platform": "instamart",
+            "source": "fallback",
+            "status": "missing_connector_url"
+          },
+          {
+            "platform": "bigbasket",
+            "source": "fallback",
+            "status": "missing_connector_url"
+          }
+        ]
+      },
+      "createdAt": "2026-03-21T15:55:49.504Z",
+      "updatedAt": "2026-03-21T15:55:49.504Z"
+    }
+  ]
+}

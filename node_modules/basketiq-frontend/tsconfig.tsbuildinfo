@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/comparisonpanel.tsx","./src/components/productcard.tsx","./src/components/skeletongrid.tsx","./src/context/cartcontext.tsx","./src/hooks/usedebouncedvalue.ts","./src/lib/api.ts"],"version":"5.9.3"}
